@@ -1,0 +1,44 @@
+<div class="container">
+  <h2>Baza Postaci</h2>
+  
+  <div class="filters-panel">
+    <input 
+      type="text" 
+      placeholder="Szukaj po nazwie..." 
+      [(ngModel)]="filterName" 
+      (input)="onFilterChange()"
+      class="filter-input"
+    >
+
+    <select [(ngModel)]="filterStatus" (change)="onFilterChange()" class="filter-select">
+      <option value="">Wszystkie Statusy</option>
+      <option value="alive">Żywy (Alive)</option>
+      <option value="dead">Martwy (Dead)</option>
+      <option value="unknown">Nieznany</option>
+    </select>
+
+    <input 
+      type="text" 
+      placeholder="Gatunek (np. Human)..." 
+      [(ngModel)]="filterSpecies" 
+      (input)="onFilterChange()"
+      class="filter-input"
+    >
+  </div>
+
+  <div class="grid">
+    <div *ngFor="let char of characters" class="card">
+      <img [src]="char.image" [alt]="char.name">
+      <h3>{{ char.name }}</h3>
+      <p>Status: <span [class.dead]="char.status === 'Dead'" [class.alive]="char.status === 'Alive'">{{ char.status }}</span></p>
+      
+      <button class="btn-fav" (click)="addToFav(char)">❤ Dodaj do ulubionych</button>
+    </div>
+  </div>
+
+  <div class="pagination">
+    <button (click)="prevPage()" [disabled]="currentPage === 1">Poprzednia</button>
+    <span>Strona: {{ currentPage }}</span>
+    <button (click)="nextPage()">Następna</button>
+  </div>
+</div>

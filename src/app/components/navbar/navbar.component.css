@@ -1,0 +1,77 @@
+nav {
+    background: #13141f;
+    border-bottom: 3px solid #39ff14;
+    padding: 1rem 2rem;
+    
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.auth-btn {
+    display: flex;
+    align-items: center;
+}
+
+a {
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+a:hover {
+    color: #39ff14;
+    text-shadow: 0 0 8px #39ff14;
+}
+
+a.active {
+    color: #13141f;
+    background-color: #39ff14;
+    box-shadow: 0 0 15px #39ff14;
+}
+
+.login-btn {
+    border: 1px solid #39ff14;
+    border-radius: 20px;
+    padding: 5px 15px;
+}
+
+.login-btn:hover {
+    background: rgba(57, 255, 20, 0.1);
+}
+
+.logout-btn {
+    background: transparent;
+    border: 2px solid #ff003c;
+    color: #ff003c;
+    padding: 5px 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.logout-btn:hover {
+    background: #ff003c;
+    color: white;
+    box-shadow: 0 0 15px #ff003c;
+}

@@ -1,0 +1,38 @@
+<div class="container">
+  <h2>Baza Odcinków</h2>
+  
+  <div class="filters-panel">
+    <input 
+      type="text" 
+      placeholder="Szukaj odcinka..." 
+      [(ngModel)]="filterName" 
+      (input)="onFilterChange()" 
+      class="filter-input"
+    >
+
+    <input 
+      type="text" 
+      placeholder="Kod (np. S01E01)..." 
+      [(ngModel)]="filterCode" 
+      (input)="onFilterChange()" 
+      class="filter-input"
+    >
+  </div>
+  
+  <div class="list">
+    <div *ngFor="let ep of episodes" class="list-item">
+      <div class="ep-info">
+        <strong>{{ ep.episode }}</strong>: {{ ep.name }} <br>
+        <small>Data emisji: {{ ep.air_date }}</small>
+      </div>
+      
+      <button class="btn-fav-small" (click)="addToFav(ep)">❤</button>
+    </div>
+  </div>
+
+  <div class="pagination">
+    <button (click)="changePage(-1)" [disabled]="page === 1">Poprzednia</button>
+    <span>{{ page }}</span>
+    <button (click)="changePage(1)">Następna</button>
+  </div>
+</div>

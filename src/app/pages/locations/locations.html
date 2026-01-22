@@ -1,0 +1,43 @@
+<div class="container">
+  <h2>Baza Lokalizacji</h2>
+  
+  <div class="filters-panel">
+    <input 
+      type="text" 
+      placeholder="Szukaj miejsca..." 
+      [(ngModel)]="filterName" 
+      (input)="onFilterChange()" 
+      class="filter-input"
+    >
+    <input 
+      type="text" 
+      placeholder="Typ (np. Planet)..." 
+      [(ngModel)]="filterType" 
+      (input)="onFilterChange()" 
+      class="filter-input"
+    >
+    <input 
+      type="text" 
+      placeholder="Wymiar (np. C-137)..." 
+      [(ngModel)]="filterDimension" 
+      (input)="onFilterChange()" 
+      class="filter-input"
+    >
+  </div>
+  
+  <div class="grid">
+    <div *ngFor="let loc of locations" class="card">
+      <h3>{{ loc.name }}</h3>
+      <p>Typ: {{ loc.type }}</p>
+      <p>Wymiar: {{ loc.dimension }}</p>
+      
+      <button class="btn-fav" (click)="addToFav(loc)">❤ Dodaj do ulubionych</button>
+    </div>
+  </div>
+
+  <div class="pagination">
+    <button (click)="changePage(-1)" [disabled]="page === 1">Poprzednia</button>
+    <span>{{ page }}</span>
+    <button (click)="changePage(1)">Następna</button>
+  </div>
+</div>

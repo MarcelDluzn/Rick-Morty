@@ -1,0 +1,33 @@
+.container { padding: 30px; }
+h2 { color: #39ff14; text-transform: uppercase; text-shadow: 0 0 5px #39ff14; margin-bottom: 20px; }
+
+.filters-panel {
+    display: flex; gap: 15px; margin-bottom: 30px;
+    background: #13141f; padding: 15px; border: 1px solid #39ff14; border-radius: 8px;
+}
+.filter-input {
+    padding: 10px; background-color: #0a0b10; border: 1px solid #39ff14;
+    color: #39ff14; border-radius: 5px; outline: none; flex: 1;
+}
+
+.list { background: #13141f; border: 2px solid #39ff14; border-radius: 12px; }
+
+.list-item {
+    border-bottom: 1px solid #39ff14; padding: 15px 20px; color: #e0e0e0;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.list-item:hover { background: rgba(57, 255, 20, 0.1); }
+.list-item strong { color: #00b0c8; font-size: 1.1rem; }
+.list-item small { color: #888; }
+
+.btn-fav-small {
+    background: transparent; border: 1px solid #ff003c; color: #ff003c;
+    border-radius: 50%; width: 35px; height: 35px; cursor: pointer;
+    font-size: 1.2rem; display: flex; align-items: center; justify-content: center;
+    transition: 0.3s;
+}
+.btn-fav-small:hover { background: #ff003c; color: white; box-shadow: 0 0 10px #ff003c; }
+
+.pagination { margin-top: 40px; display: flex; gap: 15px; align-items: center; justify-content: center; }
+button:not(.btn-fav-small) { padding: 10px 25px; cursor: pointer; background: #39ff14; border: none; border-radius: 30px; font-weight: bold; }
+button:disabled { background: #333; }

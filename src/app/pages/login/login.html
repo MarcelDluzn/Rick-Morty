@@ -1,0 +1,15 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>Portal Wstępu</h2>
+    <p>Podaj identyfikator, aby wejść.</p>
+    
+    <input 
+      type="text" 
+      [(ngModel)]="username" 
+      placeholder="Wpisz imię (np. Morty)..."
+      class="search-input"
+    >
+    
+    <button (click)="onLogin()">Zaloguj się</button>
+  </div>
+</div>

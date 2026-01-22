@@ -1,0 +1,13 @@
+<nav>
+  <div class="links">
+    <a routerLink="/characters" routerLinkActive="active">Postacie</a>
+    <a routerLink="/episodes" routerLinkActive="active">Odcinki</a>
+    <a routerLink="/locations" routerLinkActive="active">Miejsca</a>
+    <a *ngIf="auth.isLoggedIn()" routerLink="/favorites" routerLinkActive="active">Ulubione</a>
+  </div>
+
+  <div class="auth-btn">
+    <a *ngIf="!auth.isLoggedIn()" routerLink="/login" class="login-btn">Logowanie</a>
+    <button *ngIf="auth.isLoggedIn()" (click)="auth.logout()" class="logout-btn">Wyloguj</button>
+  </div>
+</nav>

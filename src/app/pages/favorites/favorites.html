@@ -1,0 +1,18 @@
+<div class="container">
+  <h2>Twoje Ulubione Zasoby</h2>
+
+  <div *ngIf="favorites.length === 0" class="empty-state">
+    <p>Jeszcze nic nie dodałeś, Morty! Rusz się!</p>
+  </div>
+
+  <div class="grid">
+    <div *ngFor="let item of favorites" class="card">
+      <img *ngIf="item.type === 'character'" [src]="item.image" alt="">
+      
+      <h3>{{ item.name }}</h3>
+      <p class="type-badge">{{ item.type | uppercase }}</p>
+      
+      <button class="btn-remove" (click)="remove(item.id, item.type)">Usuń</button>
+    </div>
+  </div>
+</div>

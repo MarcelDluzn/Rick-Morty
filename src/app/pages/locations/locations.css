@@ -1,0 +1,131 @@
+.container {
+    padding: 30px;
+}
+
+h2 {
+    color: #39ff14;
+    text-transform: uppercase;
+    text-shadow: 0 0 5px #39ff14;
+    margin-bottom: 20px;
+}
+
+.filters-panel {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    background: #13141f;
+    padding: 15px;
+    border: 1px solid #39ff14;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.1);
+}
+
+.filter-input {
+    padding: 10px;
+    background-color: #0a0b10;
+    border: 1px solid #39ff14;
+    color: #39ff14;
+    border-radius: 5px;
+    outline: none;
+    flex: 1;
+    min-width: 150px;
+}
+
+.filter-input::placeholder {
+    color: rgba(57, 255, 20, 0.5);
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #1a1c2c;
+    border: 2px dashed #39ff14;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(57, 255, 20, 0.3);
+}
+
+.card h3 {
+    color: #00b0c8;
+    margin-top: 0;
+}
+
+.card p {
+    color: #e0e0e0;
+    margin: 5px 0;
+}
+
+.btn-fav {
+    margin-top: 15px;
+    background: transparent;
+    border: 1px solid #ff003c;
+    color: #ff003c;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.btn-fav:hover {
+    background: #ff003c;
+    color: white;
+    box-shadow: 0 0 15px #ff003c;
+}
+
+.pagination {
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+button:not(.btn-fav) {
+    padding: 10px 25px;
+    cursor: pointer;
+    background: #39ff14;
+    color: #0a0b10;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px #39ff14;
+    transition: 0.3s;
+}
+
+button:hover:not(.btn-fav):not([disabled]) {
+    background: #00b0c8;
+    box-shadow: 0 0 20px #00b0c8;
+}
+
+button:disabled {
+    background: #333;
+    color: #666;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.pagination span {
+    color: #39ff14;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
